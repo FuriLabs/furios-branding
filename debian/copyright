@@ -56,3 +56,33 @@ License: GPL-3+
  License version 3 can be found in the file
  `/usr/share/common-licenses/GPL-3’.
 
+License: FuriLabs
+ Permission is hereby granted to use, copy and redistribute these
+ branding assets, in unmodified form, as part of FuriOS or for the
+ purpose of distributing, installing, displaying or promoting FuriOS,
+ including commercial distribution, provided that the original
+ copyright notice and this licence are retained.
+ .
+ Modifications necessary for rendering, resizing or conversion between
+ file formats are permitted, provided that the visual identity of the
+ branding assets is not materially altered.
+ .
+ The FuriLabs and FuriOS names, logos, emblems and associated branding
+ remain the property of their respective owners.
+ .
+ This licence does not grant permission to use these branding assets
+ to misrepresent the origin of a product, imply endorsement or
+ affiliation with FuriLabs, or identify unrelated products or services
+ without prior written permission.
+ .
+ No trademark rights are granted by this licence beyond the limited
+ permissions expressly stated above.
+ .
+ All other rights are reserved.
+ .
+ THESE ASSETS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+ OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE
+ FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE
+ OR DISTRIBUTION OF THESE ASSETS.
